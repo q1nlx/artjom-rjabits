@@ -1,0 +1,395 @@
+/* Dark theme style — minimalist */
+:root{
+  --bg:#0f0f10;
+  --panel:#1b1b1d;
+  --muted:#9aa1a6;
+  --accent:#00b4d8;<!DOCTYPE html>
+<html lang="et"><!DOCTYPE html>
+<html lang="et">
+<head><!DOCTYPE html>
+<html lang="et"># Artjom Rjabits — Portfoolio
+
+See on valmis portfoolio veebileht GitHub Pages'ile.
+
+## Kuidas avaldada<!DOCTYPE html>
+<html lang="et">
+<head><!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Veebirakenduste loomise alused — Artjom Rjabits</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>Veebirakenduste loomise alused</h1>
+      <nav class="main-nav">
+        <a href="index.html">Avaleht</a>
+        <a href="pohiopingud.html">Tagasi põhiõpingutesse</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p>Õppisin HTML-i, CSS-i ja JavaScripti aluseid ning lõin lihtsaid veebilehti. Näide HTML-koodist:</p>
+    <pre><code>&lt;h1&gt;Tere tulemast minu veebilehele!&lt;/h1&gt;
+&lt;p&gt;See on minu esimene projekt.&lt;/p&gt;</code></pre>
+
+    <p>Projektide kohta saab lisada linke või demo-lehti GitHubis.</p>
+  </main>
+
+  <footer>
+    <p>© 2025 Artjom Rjabits · Portfoolio</p>
+  </footer>
+</body>
+</html>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Valikõpingud — Artjom Rjabits</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>Valikõpingud</h1>
+      <nav class="main-nav">
+        <a href="index.html">Avaleht</a>
+        <a href="eesmargid.html">Eesmärgid</a>
+        <a href="pohiopingud.html">Põhiõpingud</a>
+        <a class="active" href="valik.html">Valikõpingud</a>
+        <a href="refleksioon.html">Refleksioon</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p>Valikainete näited, mida olen valinud oma huvide põhjal:</p>
+    <ul>
+      <li>Graafiline disain</li>
+      <li>Andmeanalüüs</li>
+      <li>Küberjulgeoleku alused</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>© 2025 Artjom Rjabits · Portfoolio</p>
+  </footer>
+</body>
+</html>
+
+1. Loo uus repo GitHubis nimega `artjom-rjabits`.<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reflektsioon — Artjom Rjabits</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>Veebipäevik / Reflektsioon</h1>
+      <nav class="main-nav">
+        <a href="index.html">Avaleht</a>
+        <a href="eesmargid.html">Eesmärgid</a>
+        <a href="pohiopingud.html">Põhiõpingud</a>
+        <a href="valik.html">Valikõpingud</a>
+        <a class="active" href="refleksioon.html">Refleksioon</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p>See õppeaasta on olnud täis uusi teadmisi ja väljakutseid. Olen õppinud lahendama tehnilisi ülesandeid ning töötama meeskonnas. Kavatsen tulevikus täiustada oma veebiprojekte ja lisada uusi demo-lehti.</p>
+  </main>
+
+  <footer>
+    <p>© 2025 Artjom Rjabits · Portfoolio</p>
+  </footer>
+</body>
+</html>
+
+2. Laadi üles kõik failid (root tasemel).
+3. Mine `Settings → Pages` ja vali branch `main` ja kausta `/ (root)`.
+4. Salvesta. Mõne hetke pärast on su leht saadaval: `https://<su-github-kasutaja>.github.io/artjom-rjabits/`
+
+## Failid
+- index.html — Avaleht
+- eesmargid.html — Isikliku arengu eesmärgid
+- pohiopingud.html — Ülevaade põhiõpingutest
+- programmeerimine.html — Programmeerimise alused
+- veebirakendused.html — Veebirakenduste loomise alused
+- valik.html — Valikõpingud
+- refleksioon.html — Veebipäevik / Reflektsioon
+- style.css — Stiilifail (tume teema)
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Programmeerimise alused — Artjom Rjabits</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>Programmeerimise alused</h1>
+      <nav class="main-nav">
+        <a href="index.html">Avaleht</a>
+        <a href="pohiopingud.html">Tagasi põhiõpingutesse</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p>Selles aines õppisin programmeerimise põhialuseid Pythonis. Allpool on väike näide mu koodist:</p>
+    <pre><code>def tervita(nimi):
+    print(f"Tere, {nimi}!")
+
+tervita("Artem")</code></pre>
+
+    <p>Õppisin muutujate, tsüklite, funktsioonide ja tingimuslausete kasutamist. Lõin ka väikese kalkulaatori ja lihtsa mängu.</p>
+  </main>
+
+  <footer>
+    <p>© 2025 Artjom Rjabits · Portfoolio</p>
+  </footer>
+</body>
+</html>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Põhiõpingud — Artjom Rjabits</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>Põhiõpingud</h1>
+      <nav class="main-nav">
+        <a href="index.html">Avaleht</a>
+        <a href="eesmargid.html">Eesmärgid</a>
+        <a class="active" href="pohiopingud.html">Põhiõpingud</a>
+        <a href="valik.html">Valikõpingud</a>
+        <a href="refleksioon.html">Refleksioon</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p>Siin on põhiõppeained ja lingid alamlehtedele:</p>
+    <ul>
+      <li><a href="programmeerimine.html">Programmeerimise alused</a></li>
+      <li><a href="veebirakendused.html">Veebirakenduste loomise alused</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>© 2025 Artjom Rjabits · Portfoolio</p>
+  </footer>
+</body>
+</html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Isikliku arengu eesmärgid — Artjom Rjabits</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>Isikliku arengu eesmärgid</h1>
+      <nav class="main-nav">
+        <a href="index.html">Avaleht</a>
+        <a class="active" href="eesmargid.html">Isikliku arengu eesmärgid</a>
+        <a href="pohiopingud.html">Põhiõpingud</a>
+        <a href="valik.html">Valikõpingud</a>
+        <a href="refleksioon.html">Reflektsioon</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <ul class="goals">
+      <li>Arendada programmeerimisoskusi (Python, HTML, JavaScript)</li>
+      <li>Luua funktsionaalseid ja esteetilisi veebilehti</li>
+      <li>Parandada aja planeerimise ja projektijuhtimise oskusi</li>
+      <li>Täiustada meeskonnatöö ja suhtlemisoskusi</li>
+      <li>Jätkata enesearendust ja õppida uusi tehnoloogiaid</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>© 2025 Artjom Rjabits · Portfoolio</p>
+  </footer>
+</body>
+</html>
+
+  --text:#f2f2f2;<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Artjom Rjabits | Portfoolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1 class="site-title">Artjom Rjabits</h1>
+      <nav class="main-nav">
+        <a href="index.html">Avaleht</a>
+        <a href="eesmargid.html">Isikliku arengu eesmärgid</a>
+        <div class="dropdown">
+          <a href="pohiopingud.html" class="dropbtn">Põhiõpingud ▾</a>
+          <div class="dropdown-content">
+            <a href="programmeerimine.html">Programmeerimise alused</a>
+            <a href="veebirakendused.html">Veebirakenduste loomise alused</a>
+          </div>
+        </div>
+        <a href="valik.html">Valikõpingud</a>
+        <a href="refleksioon.html">Veebipäevik / Reflektsioon</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Tere tulemast minu portfooliosse!</h2>
+      <p>Olen <strong>Artjom Rjabits</strong>, õpin IT erialal. See portfoolio kajastab minu õpiteekonda, eesmärke ja projekte.</p>
+      <p>Siit leiad informatsiooni minu põhi- ja valikainete kohta, näiteid koodist ning refleksioone õppeprotsessist.</p>
+    </section>
+
+    <section>
+      <h3>Lühike ülevaade</h3>
+      <p>Lehe menüüst saad valida erinevaid alalehti: Põhiõpingud, Valikõpingud, Isikliku arengu eesmärgid ja Veebipäevik. Iga alamleht sisaldab teksti, koodinäiteid ja selgitusi.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Artjom Rjabits · Portfoolio</p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Põhiõpingud — Artjom Rjabits</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>Põhiõpingud</h1>
+      <nav class="main-nav">
+        <a href="index.html">Avaleht</a>
+        <a href="eesmargid.html">Eesmärgid</a>
+        <a class="active" href="pohiopingud.html">Põhiõpingud</a>
+        <a href="valik.html">Valikõpingud</a>
+        <a href="refleksioon.html">Refleksioon</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p>Siin on põhiõppeained ja lingid alamlehtedele:</p>
+    <ul>
+      <li><a href="programmeerimine.html">Programmeerimise alused</a></li>
+      <li><a href="veebirakendused.html">Veebirakenduste loomise alused</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>© 2025 Artjom Rjabits · Portfoolio</p>
+  </footer>
+</body>
+</html>
+
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{max-width:980px;margin:0 auto;padding:20px}
+
+header{
+  background:var(--panel);
+  border-bottom:1px solid rgba(255,255,255,0.03);
+  position:sticky;top:0;z-index:20;
+}
+
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.site-title{margin:0;color:var(--accent);font-size:20px;letter-spacing:0.4px}
+
+.main-nav{display:flex;gap:8px;align-items:center}
+.main-nav a{color:var(--text);text-decoration:none;padding:8px 10px;border-radius:6px;font-size:15px}
+.main-nav a:hover{background:rgba(255,255,255,0.03)}
+.main-nav a.active{background:var(--accent);color:#081018}
+
+.dropdown{position:relative;display:inline-block}
+.dropdown-content{display:none;position:absolute;right:0;background:var(--panel);min-width:220px;border-radius:6px;padding:8px;box-shadow:0 8px 24px rgba(0,0,0,0.6)}
+.dropdown-content a{display:block;padding:8px;border-radius:6px;color:var(--text);text-decoration:none}
+.dropdown:hover .dropdown-content{display:block}
+
+.hero{padding:28px 0}
+.hero h2{margin-top:0;color:var(--accent)}
+.hero p{color:var(--muted)}
+
+main{padding-bottom:120px}
+
+h1,h2,h3{margin:0 0 12px 0}
+ul{padding-left:20px}
+pre{background:#0a0a0a;padding:12px;border-radius:8px;overflow:auto;color:#dbeafe}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+
+footer{position:fixed;bottom:0;left:0;width:100%;background:var(--panel);color:var(--muted);text-align:center;padding:8px 12px;border-top:1px solid rgba(255,255,255,0.02)}
+@media(max-width:720px){
+  .header-inner{flex-direction:column;gap:8px}
+  .main-nav{flex-wrap:wrap;justify-content:center}
+  .dropdown-content{right:unset;left:0}
+}
+
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reflektsioon — Artjom Rjabits</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>Veebipäevik / Reflektsioon</h1>
+      <nav class="main-nav">
+        <a href="index.html">Avaleht</a>
+        <a href="eesmargid.html">Eesmärgid</a>
+        <a href="pohiopingud.html">Põhiõpingud</a>
+        <a href="valik.html">Valikõpingud</a>
+        <a class="active" href="refleksioon.html">Refleksioon</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p>See õppeaasta on olnud täis uusi teadmisi ja väljakutseid. Olen õppinud lahendama tehnilisi ülesandeid ning töötama meeskonnas. Kavatsen tulevikus täiustada oma veebiprojekte ja lisada uusi demo-lehti.</p>
+  </main>
+
+  <footer>
+    <p>© 2025 Artjom Rjabits · Portfoolio</p>
+  </footer>
+</body>
+</html>
